@@ -1,0 +1,72 @@
+{
+  "dataset": "Breast Cancer Wisconsin Diagnostic",
+  "rows": 569,
+  "features": [
+    "mean radius",
+    "mean texture",
+    "mean perimeter",
+    "mean area",
+    "mean smoothness",
+    "mean compactness",
+    "mean concavity",
+    "mean concave points",
+    "mean symmetry",
+    "mean fractal dimension",
+    "radius error",
+    "texture error",
+    "perimeter error",
+    "area error",
+    "smoothness error",
+    "compactness error",
+    "concavity error",
+    "concave points error",
+    "symmetry error",
+    "fractal dimension error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst smoothness",
+    "worst compactness",
+    "worst concavity",
+    "worst concave points",
+    "worst symmetry",
+    "worst fractal dimension"
+  ],
+  "target_names": [
+    "malignant",
+    "benign"
+  ],
+  "test_rows": 143,
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.986013986013986,
+      "precision": 0.9888888888888889,
+      "recall": 0.9888888888888889,
+      "f1_score": 0.9888888888888889,
+      "roc_auc": 0.9976939203354298
+    },
+    "random_forest": {
+      "accuracy": 0.958041958041958,
+      "precision": 0.9565217391304348,
+      "recall": 0.9777777777777777,
+      "f1_score": 0.967032967032967,
+      "roc_auc": 0.9939203354297694
+    },
+    "support_vector_machine": {
+      "accuracy": 0.986013986013986,
+      "precision": 0.9888888888888889,
+      "recall": 0.9888888888888889,
+      "f1_score": 0.9888888888888889,
+      "roc_auc": 0.9983228511530399
+    }
+  },
+  "selected_model": "support_vector_machine",
+  "selected_metrics": {
+    "accuracy": 0.986013986013986,
+    "precision": 0.9888888888888889,
+    "recall": 0.9888888888888889,
+    "f1_score": 0.9888888888888889,
+    "roc_auc": 0.9983228511530399
+  }
+}
